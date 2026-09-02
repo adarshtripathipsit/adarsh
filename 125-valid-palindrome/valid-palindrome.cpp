@@ -5,10 +5,10 @@ public:
         int j = s.length() - 1;
         
         while (i < j) {
-            while (i < j && !isalnum(s[i])) {
+            while (!isalnum(s[i])&& i < j  ) {
                 i++;
             }
-            while (i < j && !isalnum(s[j])) {
+            while  (!isalnum(s[j]) && i < j ) {
                 j--;
             }
             if (tolower(s[i]) != tolower(s[j])) {
